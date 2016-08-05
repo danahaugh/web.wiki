@@ -42,16 +42,16 @@ Terminal
 
 Open your command-line interface. Type the following structure in order to access the directory you desire:  
 
-**For webforge**
+**For webforge**  
 ssh username@webforge.library.stonybrook.edu  
-enter password:
+enter password:  
 
-**For live site**
+**For live site**  
 ssh username@library.stonybrook.edu  
 enter password:  
 
 Depending on the access you have, you may need to login as 'root' in order to make changes to files. To switch to root access, type the following:  
 
-sudo su root
+sudo su root  
 
 You should now see 'root@webforge' or 'root@library' depending on the directory you are working on.
