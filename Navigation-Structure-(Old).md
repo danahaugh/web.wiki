@@ -1,6 +1,5 @@
 **Contact Person: **Dana Haugh, Web Services Librarian, dana.haugh@stonybrook.edu
 
-**Last Updated:** 8/5/2016
 
 ***
 
