@@ -4,8 +4,9 @@ This document will walk you through accessing the file directory for WordPress u
 
 
 ***
-
-# Download FTP client
+#Accessing the directory  
+There are a few ways you can access the website directories. The following instructions will offer guidance for FTP and command line entrance.  
+## FTP client
 
 If you already have an FTP client installed on your computer, skip to the [next step](https://github.com/danahaugh/web/wiki/Accessing-the-File-Directory-for-WordPress#using-the-ftp). If you don't:
 
