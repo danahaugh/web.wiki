@@ -57,3 +57,5 @@ Depending on the access you have, you may need to login as 'root' in order to ma
 sudo su root  
 
 You should now see 'root@webforge' or 'root@library' depending on the directory you are working on.
+
+#Path Structures
