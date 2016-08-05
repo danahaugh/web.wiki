@@ -48,15 +48,14 @@ Open your command-line interface. Type the following structure in order to acces
 **For webforge**  
     
      ssh [username]@webforge.library.stonybrook.edu 
-     [enter]
-     password  
+ 
 
 **For live site**  
    
      ssh [username]@library.stonybrook.edu  
-     [enter]
-     password:  
+   
 
+Press enter. You will then be prompted to enter your password.  
 Depending on the access you have, you may need to login as 'root' in order to make changes to files. To switch to root access, type the following:  
 
     sudo su root  
