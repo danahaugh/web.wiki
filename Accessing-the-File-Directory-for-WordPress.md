@@ -32,6 +32,8 @@ The host name should reflect the file directory you are attempting to access (de
 
 Once you have logged in, follow the path to locate and edit files. (Skip to Path Structures)
 
+  
+  
 ##Using the Command Line
 
 _For Windows_:  
