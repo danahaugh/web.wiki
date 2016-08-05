@@ -5,7 +5,7 @@
 ***
 ### About this document  
 
-This document contains the new structure (2016) for the library main website, as well as the associated links.
+This document contains the new structure (2016) for the main library website <http://library.stonybrook.edu/>, as well as the associated links.
 
 ## 
 
